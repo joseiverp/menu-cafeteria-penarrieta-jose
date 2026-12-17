@@ -18,3 +18,16 @@ Herramientas de software necesarias:
 
 ## Publicación
 El menú se publicará con [GitHub Pages](githubpages.com)
+
+## Estructura del proyecto
+```text
+├── CHANGELOG.md
+├── css
+│   └── estilos.css
+├── img
+│   ├── bocadillo.svg
+│   ├── fruta.svg
+│   └── logo-cafeteria.svg
+├── index.html
+└── README.md
+```
